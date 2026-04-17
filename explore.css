@@ -1,0 +1,48 @@
+/* EXPLORE */
+
+.explore {
+  min-height: 100vh;
+  padding: 120px 80px;
+  background: #f2f2f2;
+  color: #111;
+}
+
+.word-section {
+  margin-bottom: 120px;
+  text-align: center;
+}
+
+.word-section h2 {
+  font-size: 60px;
+  letter-spacing: 6px;
+  margin-bottom: 40px;
+}
+
+/* LETTERS */
+
+.letters {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.letter-item {
+  text-align: center;
+  width: 140px;
+}
+
+.letter {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.full-form h4 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.full-form p {
+  font-size: 13px;
+  opacity: 0.7;
+}

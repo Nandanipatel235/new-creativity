@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #111;
+  color: white;
+}
+
+/* INTRO */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.intro-text {
+  font-size: 60px;
+  letter-spacing: 8px;
+}
+
+.intro-text span {
+  opacity: 0;
+  transform: translateY(30px);
+  display: inline-block;
+}
+
+/* HEADER */
+
+.header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  padding: 20px 60px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+
+  z-index: 1000;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+/* HOME */
+
+.home {
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding-top: 80px;
+}
+
+.home-content {
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.explore-btn {
+  font-size: 18px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  opacity: 0.7;
+  transform: translateX(6px);
+}
+
+
+/* DIGITAL SERVICES SECTION */
+
+.digital-services {
+  padding: 120px 80px;
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+}
+
+.dm-heading {
+  font-size: 48px;
+  margin-bottom: 80px;
+  letter-spacing: 4px;
+}
+
+.dm-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.dm-card {
+  background: #1a1a1a;
+  padding: 40px 20px;
+  border-radius: 15px;
+  opacity: 0;
+  transform: translateY(80px);
+  transition: 0.4s ease;
+}
+
+.dm-card:hover {
+  transform: translateY(-10px);
+  background: #222;
+}
+
+.dm-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #00bfff;
+}
+
+.dm-card p {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media(max-width: 992px){
+  .dm-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 600px){
+  .dm-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* FOOTER */
+
+.footer {
+  background: #000;
+  padding: 30px;
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.7;
+}
